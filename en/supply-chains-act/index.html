@@ -28,13 +28,13 @@ a{color:inherit}
 #nf-header{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
 .nf-header-inner{max-width:1240px;margin:0 auto;padding:0 28px;height:68px;display:flex;align-items:center}
 .nf-header-logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:28px;flex-shrink:0}
-.nf-logo-img{width:44px;height:44px;object-fit:contain;display:block}
+.nf-logo-img{height:44px;width:auto;max-width:140px;object-fit:contain;display:block}
 .nf-logo-text{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--charcoal);white-space:nowrap}
 .nf-logo-text em{font-style:italic;color:var(--teal-dark)}
 .nf-header-nav{display:flex;align-items:center;gap:2px;flex:1}
-.nf-nav-tab{font-size:.74rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--charcoal-soft);text-decoration:none;padding:8px 10px;border-radius:3px;transition:color .2s,background .2s;white-space:nowrap}
+.nf-nav-tab{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--charcoal-soft);text-decoration:none;padding:8px 10px;border-radius:3px;transition:color .2s,background .2s;white-space:nowrap}
 .nf-nav-tab:hover,.nf-nav-tab.nf-active{color:var(--charcoal);background:var(--teal-light)}
-.nf-header-cta{font-size:.74rem;font-weight:900;letter-spacing:.05em;text-transform:uppercase;color:var(--charcoal);background:var(--teal);text-decoration:none;padding:10px 16px;border-radius:3px;flex-shrink:0;margin-left:12px;white-space:nowrap;transition:background .2s}
+.nf-header-cta{font-size:.72rem;font-weight:900;letter-spacing:.05em;text-transform:uppercase;color:var(--charcoal);background:var(--teal);text-decoration:none;padding:10px 16px;border-radius:3px;flex-shrink:0;margin-left:12px;white-space:nowrap;transition:background .2s}
 .nf-header-cta:hover{background:var(--teal-dark)}
 .nf-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;background:none;border:none;cursor:pointer;margin-left:auto;padding:10px}
 .nf-burger span{display:block;width:22px;height:2px;background:var(--charcoal);border-radius:2px;transition:transform .25s,opacity .25s}
@@ -47,10 +47,8 @@ a{color:inherit}
 .nf-mobile-tab:last-child{border-bottom:none}
 .nf-mobile-cta{color:var(--teal-dark)}
 @media(max-width:1100px){.nf-header-nav,.nf-header-cta{display:none}.nf-burger{display:flex}.nf-header-inner{height:60px}}
-html[lang=fr] .nf-nav-tab{font-size:.68rem;padding:8px 8px}
-html[lang=fr] .nf-header-cta{font-size:.68rem}
 html[lang=fr] .nf-header-inner{max-width:1480px;padding:0 20px}html[lang=fr] .nf-header-logo{margin-right:14px}
-@media(max-width:1439px){html[lang=fr] .nf-header-nav,html[lang=fr] .nf-header-cta{display:none}html[lang=fr] .nf-burger{display:flex}}
+@media(max-width:1399px){html[lang=fr] .nf-header-nav,html[lang=fr] .nf-header-cta{display:none}html[lang=fr] .nf-burger{display:flex}}
 @media(max-width:420px){.nf-logo-text{font-size:.95rem}}
 /* buttons */
 .btn-primary{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:var(--charcoal);font-size:.88rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:16px 30px;border-radius:3px;transition:background .2s,transform .15s;min-height:44px}
@@ -140,8 +138,7 @@ footer .copy{margin-top:6px;color:rgba(255,255,255,.55)}
 <header id="nf-header">
 <div class="nf-header-inner">
 <a href="https://naciaforge.com/" class="nf-header-logo" aria-label="Nacia Forge home">
-<img src="/NF-1.png" alt="Nacia Forge logo" class="nf-logo-img" width="44" height="44" onerror="this.style.display='none'" />
-<span class="nf-logo-text">Nacia <em>Forge</em></span>
+<img src="/NF-1.png" alt="Nacia Forge logo" class="nf-logo-img" width="96" height="44" onerror="this.style.display='none'" />
 </a>
 <nav class="nf-header-nav" aria-label="Main menu">
 <a href="https://naciaforge.com/#deliver" class="nf-nav-tab">What we deliver</a>
@@ -263,7 +260,6 @@ footer .copy{margin-top:6px;color:rgba(255,255,255,.55)}
 </section>
 </main>
 <footer>
-<p>Nacia Forge · <a href="tel:+18333334045">1-833-333-4045</a> · <a href="mailto:info@naciaforge.com">info@naciaforge.com</a></p>
 <p>100% Indigenous woman-owned (Huron-Wendat Nation) · IBD-registered · CCIB-certified</p>
 <p class="copy">© 2026 Nacia Forge</p>
 </footer>
